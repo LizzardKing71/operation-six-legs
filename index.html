@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111a1d">
+<title>Operation Six Legs</title>
+<style>
+:root{color-scheme:dark;--bg:#101819;--panel:#182323;--line:#344443;--ink:#e8eee8;--muted:#a7b7b1;--mint:#acddad;--gold:#eaca8e;--red:#e2a286;--blue:#9cd0df}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0,#20312b 0,transparent 48%),var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,select{font:inherit;color:inherit}button{touch-action:manipulation;cursor:pointer}button:focus-visible,select:focus-visible{outline:2px solid var(--mint);outline-offset:3px}button:disabled{cursor:not-allowed;opacity:.42}button:not(:disabled):active{transform:translateY(1px)}main{max-width:1120px;margin:auto;padding:24px 20px max(30px,env(safe-area-inset-bottom))}header{display:flex;justify-content:space-between;align-items:flex-end;gap:18px;padding:16px 0 22px;border-bottom:1px solid var(--line)}.brand{color:var(--mint);font-size:12px;letter-spacing:.14em;font-weight:700;text-transform:uppercase}h1{font-size:clamp(32px,6vw,53px);line-height:1.02;letter-spacing:-.055em;margin:10px 0 8px}h2{font-size:19px;letter-spacing:-.02em;margin:0 0 12px}h3{font-size:16px;margin:0}p{margin:8px 0;color:var(--muted)}.subtitle{color:var(--muted);font-size:14px}.controls{display:flex;gap:8px;align-items:end;flex-wrap:wrap}.field{display:grid;gap:4px}.field label{font-size:11px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.08em}select,.neutral{min-height:44px;background:#21302e;border:1px solid #4a5c56;border-radius:8px;padding:9px 13px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0 12px}.stat{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:13px 15px}.stat label{display:block;color:var(--muted);font-size:12px}.stat strong{font-weight:650;font-size:clamp(20px,4vw,29px);font-variant-numeric:tabular-nums;color:var(--mint)}.stat strong small{font-size:13px;color:var(--muted);font-weight:500}.status{display:flex;gap:10px;align-items:center;min-height:46px;background:#202e28;border-left:3px solid var(--mint);border-radius:6px;padding:10px 13px;color:var(--mint)}.status.warn{color:var(--gold);border-color:var(--gold)}.status.end{color:var(--blue);border-color:var(--blue)}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:14px;margin-top:14px;align-items:start}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:17px;min-width:0}.subject-head{display:flex;align-items:center;justify-content:space-between;gap:12px}.eyebrow{font-size:11px;letter-spacing:.12em;color:var(--muted);font-weight:700;text-transform:uppercase}.subject-name{font-size:25px;margin:2px 0 0}.label-pill{font-size:11px;border:1px solid #526759;color:var(--mint);border-radius:20px;padding:4px 9px;white-space:nowrap}.specimen{display:grid;place-items:center;position:relative;min-height:190px;margin:14px 0;background:radial-gradient(ellipse,#30413960 1%,transparent 65%),repeating-linear-gradient(0deg,transparent 0 23px,#80a68c14 23px 24px),repeating-linear-gradient(90deg,transparent 0 23px,#80a68c14 23px 24px);border:1px solid var(--line);border-radius:9px}.specimen svg{width:145px;height:170px;display:block;margin:8px}.specimen #bug{transform-origin:90px 100px;animation:sway 4s ease-in-out infinite}.specimen.ended #bug{animation-play-state:paused}.specimen .corner{position:absolute;bottom:8px;left:10px;font-size:10px;color:var(--muted);letter-spacing:.1em}@keyframes sway{50%{transform:rotate(2deg)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}.inspect{min-height:104px;padding:12px;border-radius:8px;background:#111c1b;border:1px solid #344643}.inspect h3{color:var(--mint)}.inspect p{font-size:13px;margin:5px 0}.sys-list{display:grid;gap:7px}.sys{display:grid;width:100%;grid-template-columns:1fr auto;gap:5px 10px;text-align:left;background:#1c2927;border:1px solid #354843;border-radius:8px;padding:8px 11px;min-height:43px}.sys:hover{background:#293b34}.sys[aria-pressed="true"]{border-color:var(--mint);background:#263b30}.sys strong{font-size:13px;font-weight:600}.sys .pct{font-size:12px;font-variant-numeric:tabular-nums;color:var(--muted)}.meter{grid-column:1/-1;background:#34413c;height:5px;border-radius:8px;overflow:hidden}.fill{background:#8cce9a;height:100%;transition:width .3s}.fill.low{background:var(--red)}.fill.mid{background:var(--gold)}.console{grid-column:1/-1}.tabs{display:flex;gap:5px;border:1px solid var(--line);border-radius:9px;padding:4px;margin-bottom:14px;background:#111b1b}.tab{flex:1;border:0;background:transparent;text-align:center;color:var(--muted);padding:11px 6px;min-height:44px;border-radius:6px;font-weight:600;font-size:13px}.tab[aria-selected="true"]{background:#35483b;color:var(--mint)}.tab:hover{color:var(--ink)}.console-info{margin-bottom:12px;font-size:13px}.action-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.action{display:block;width:100%;min-height:90px;text-align:left;background:#202e2a;border:1px solid #46574d;border-radius:9px;padding:12px}.action:not(:disabled):hover{background:#304339;border-color:var(--mint)}.action-head{display:flex;justify-content:space-between;align-items:flex-start;gap:6px;font-weight:650;font-size:14px;color:var(--ink)}.cost{font-size:12px;border-radius:20px;padding:2px 7px;background:#13241a;color:var(--mint);white-space:nowrap}.action small{display:block;color:var(--muted);margin-top:5px;line-height:1.4}.active-effect{margin-top:13px;background:#1f2926;border:1px solid #485a4d;border-radius:8px;padding:10px 12px;color:var(--gold);font-size:13px}.active-effect:empty{display:none}.note{font-size:12px;color:var(--muted);margin:13px 0 0}.log-panel{grid-column:1/-1}.log{max-height:240px;overflow:auto;scrollbar-width:thin;display:grid;gap:0}.entry{display:grid;grid-template-columns:65px 1fr;gap:10px;padding:9px 0;border-bottom:1px solid #2d3d38;font-size:13px}.entry:last-child{border:0}.entry time{color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums}.entry span{color:#d4ded6}.intro{margin:12px 0;font-size:13px;color:var(--muted)}footer{font-size:12px;color:var(--muted);margin-top:20px;line-height:1.6}.help{margin-top:13px;color:var(--muted);font-size:13px}.help summary{cursor:pointer;color:var(--mint);padding:5px 0}.help p{margin:9px 0}.section-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px}.section-head small{font-size:12px;color:var(--muted)}.chamber-visual{border:1px solid #53645b;background:#121f20;border-radius:8px;display:flex;align-items:center;justify-content:center;gap:20px;min-height:112px;margin-bottom:12px;padding:15px;overflow:hidden}.house{width:86px;height:55px;border:2px solid #9bb7b1;position:relative;margin-top:25px;flex:none;background:linear-gradient(140deg,#42555255,#12272355)}.house:before{content:"";position:absolute;left:10px;top:-35px;width:59px;height:59px;border-left:2px solid #9bb7b1;border-top:2px solid #9bb7b1;transform:rotate(45deg);background:#253331;z-index:0}.house:after{content:"";position:absolute;bottom:0;left:31px;width:20px;height:30px;border:1px solid #81968f;background:#172827;z-index:1}.chamber-visual strong{color:var(--blue)}.chamber-visual p{font-size:12px;margin:2px 0}.genetic-visual{border:1px solid #53645b;background:#121f20;padding:12px 14px;border-radius:8px;margin-bottom:12px;display:flex;align-items:center;gap:12px}.gene-icon{font-size:32px;color:var(--blue);line-height:1}.gene-caption{font-size:13px;color:var(--muted)}.gene-caption strong{color:var(--blue);display:block}
+@media(max-width:650px){main{padding:14px 12px max(24px,env(safe-area-inset-bottom))}header{align-items:flex-start;flex-direction:column;gap:14px;padding-top:10px}.controls{width:100%;justify-content:space-between}.controls .field{flex:1}.controls select{width:100%}.stat{padding:10px 9px}.stats{gap:6px}.stat label{font-size:11px}.layout{grid-template-columns:1fr;gap:10px}.panel{padding:13px}.specimen{min-height:136px}.specimen svg{width:110px;height:130px}.subject-head h2{margin-bottom:0}.inspect{min-height:0}.action-list{grid-template-columns:1fr}.action{min-height:72px}.console{grid-column:auto}.log-panel{grid-column:auto}.tabs{gap:2px}.tab{font-size:12px;padding:10px 3px}.entry{grid-template-columns:56px 1fr}.status{font-size:13px}.chamber-visual{gap:15px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><div class="brand">Branch 7 / Cockroach Research Institute</div><h1>Operation Six Legs</h1><div class="subtitle">System Failure · Chess, not Doom. · v0.2</div></div>
+<div class="controls"><div class="field"><label for="difficulty">Difficulty</label><select id="difficulty"><option value="0">Standard</option><option value="1">Resilient</option><option value="2">Heinrich Prime</option></select></div><button class="neutral" id="reset">New experiment</button></div>
+</header>
+<div class="stats">
+<div class="stat"><label>Research points</label><strong id="rp">8</strong></div>
+<div class="stat"><label>Turn</label><strong id="turn">0 <small>/ 30</small></strong></div>
+<div class="stat"><label>Subject integrity</label><strong id="integrity">100%</strong></div>
+</div>
+<div id="status" class="status" role="status"></div>
+<div class="layout">
+<section class="panel" aria-labelledby="subject">
+<div class="subject-head"><div><div class="eyebrow">Subject H-001</div><h2 class="subject-name" id="subject">Heinrich</h2></div><span class="label-pill" id="subjectState">Active</span></div>
+<div class="specimen" id="specimen">
+<svg viewBox="0 0 180 210" role="img" aria-label="Stylized cockroach specimen"><g id="bug" stroke="#b18c63" stroke-width="4" stroke-linecap="round"><path d="M77 49 Q35 3 20 8 M103 49 Q145 3 160 8 M65 75 L35 55 12 70 M115 75 L145 55 168 70 M60 105 L25 100 9 125 M120 105 L155 100 171 125 M65 135 L36 158 22 190 M115 135 L144 158 158 190" fill="none"/><ellipse cx="90" cy="115" rx="39" ry="66" fill="#76503a"/><ellipse cx="90" cy="48" rx="22" ry="20" fill="#523d2d"/><path d="M90 65 L90 178 M58 92 Q90 105 122 92 M53 120 Q90 133 127 120 M61 148 Q90 160 119 148" stroke="#c39a70" fill="none"/></g></svg>
+<div class="corner">STYLIZED SPECIMEN</div></div>
+<div class="inspect"><h3 id="bioTitle">Nervous</h3><p id="bio"></p></div>
+</section>
+<section class="panel" aria-labelledby="systemTitle"><div class="section-head"><h2 id="systemTitle">Biological systems</h2><small>Tap to inspect</small></div><div class="sys-list" id="systems"></div></section>
+<section class="panel console" aria-labelledby="consoleTitle">
+<h2 id="consoleTitle">Research console</h2>
+<div class="tabs" aria-label="Research rooms">
+<button class="tab" data-tab="general" aria-selected="true">Systems</button><button class="tab" data-tab="genetics" aria-selected="false">Genetics lab</button><button class="tab" data-tab="chamber" aria-selected="false">The Chamber</button>
+</div>
+<div id="consoleContent"></div>
+<div id="effect" class="active-effect" aria-live="polite"></div>
+<p class="note">Game values are invented. They are not experimental results, actual exposure guidance, or predictions of survival.</p>
+<details class="help"><summary>How to play</summary><p>Observe to earn research points, then use fictional disruptions on the selected system. Every action advances a turn and earns 2 RP in background research. A recovery bonus occurs every third turn. Genetic anomalies create persistent game effects; the Chamber adds a randomized abstract stress event.</p><p>Bring all eight simulated systems to zero before the end of turn 30 to win. No shortcuts: prioritize points and balance your research across systems. Changing difficulty is applied when you start a new experiment. Your game is saved locally in this browser when supported.</p></details>
+</section>
+<section class="panel log-panel" aria-labelledby="logTitle"><div class="section-head"><h2 id="logTitle">Observation log</h2><small>Newest first</small></div><div class="log" id="log" aria-live="polite"></div></section>
+</div>
+<footer>Original fictional strategy game. Biology notes are general educational context. No live animal experiments, real genetic engineering, chemical recipes, or toxicity models are represented. <br>Research Director: “Please distinguish the simulation from the science.”</footer>
+</main>
+<script>
+'use strict';
+const SYSTEMS=[
+['Nervous','A brain, ventral nerve cord and ganglia coordinate movement, sensory information and behavior.'],
+['Respiratory','Spiracles open to a network of tracheae that carries gases to tissues. Cockroaches do not have lungs.'],
+['Circulatory','An open circulatory system moves hemolymph through the body cavity; oxygen is mainly supplied by the tracheal system.'],
+['Digestive','The foregut, midgut and hindgut divide food storage, processing and absorption into different functions.'],
+['Excretory','Malpighian tubules remove wastes; rectal pads help recover water and salts.'],
+['Musculoskeletal','The chitin-containing cuticle supports the body and provides attachment points for muscles.'],
+['Immune','Insects have innate immune responses including cellular defenses and antimicrobial molecules.'],
+['Reproductive','Reproduction involves sperm and eggs, and females produce egg cases called oothecae.']
+];
+const MAX_TURNS=30, SAVE_KEY='operation-six-legs-v02';
+const $=id=>document.getElementById(id);
+let s, tab='general';
+function initial(){return {hp:SYSTEMS.map(()=>100),rp:8,turn:0,target:0,upgrade:false,ended:false,difficulty:Number($('difficulty').value),anomaly:null,logs:[{turn:0,text:'Facilities Manager: Experiment authorized. Please mind the budget.'}]};}
+function save(){try{localStorage.setItem(SAVE_KEY,JSON.stringify(s));}catch(_){}}
+function valid(v){return v&&Array.isArray(v.hp)&&v.hp.length===SYSTEMS.length&&v.hp.every(x=>Number.isFinite(x)&&x>=0&&x<=100)&&Number.isInteger(v.turn)&&v.turn>=0&&v.turn<=MAX_TURNS&&Number.isFinite(v.rp)&&v.rp>=0&&Number.isInteger(v.target)&&v.target>=0&&v.target<SYSTEMS.length&&[0,1,2].includes(v.difficulty)&&Array.isArray(v.logs)&&(!v.anomaly||(Number.isInteger(v.anomaly.remaining)&&v.anomaly.remaining>0&&Number.isInteger(v.anomaly.target)&&v.anomaly.target>=0&&v.anomaly.target<SYSTEMS.length));}
+function load(){try{const v=JSON.parse(localStorage.getItem(SAVE_KEY));if(valid(v))return v;}catch(_){}return initial();}
+function log(message){s.logs.unshift({turn:s.turn,text:message});s.logs=s.logs.slice(0,80);}
+function clamp(v){return Math.min(100,Math.max(0,v));}
+function damage(i,n){s.hp[i]=clamp(s.hp[i]-Math.max(0,n));}
+function actionData(){
+if(tab==='general')return [
+['observe','Observe subject','+5 RP','Collect observations and replenish research points.',0],
+['hit','Fictional system glitch','3 RP','Apply an immediate game disruption to '+SYSTEMS[s.target][0]+'.',3],
+['cascade','Cascade anomaly','6 RP','Distribute abstract damage across the simulated systems.',6],
+['upgrade','Amplified research','7 RP','Unlock a stronger fictional system-glitch action for the rest of this run.',7,s.upgrade]
+];
+if(tab==='genetics')return [
+['gene','Simulated genetic disease','8 RP','Introduce an invented inherited disorder on the selected system. Persists for four game turns and reduces the system score.',8,Boolean(s.anomaly)],
+['observe','Analyze virtual genome','+5 RP','Collect abstract genomic observations. No real gene editing is modeled.',0]
+];
+return [
+['smoke','Cigarette smoke exposure','6 RP','Run a fictional chamber event that randomly changes integrity scores. No dose, duration or real toxicology is calculated.',6],
+['observe','Inspect chamber','+5 RP','Record a virtual observation without adding stress.',0]
+];
+}
+function render(){
+const average=Math.round(s.hp.reduce((a,b)=>a+b,0)/SYSTEMS.length);
+$('rp').textContent=s.rp;
+$('turn').replaceChildren(document.createTextNode(s.turn+' '));const limit=document.createElement('small');limit.textContent='/ '+MAX_TURNS;$('turn').append(limit);
+$('integrity').textContent=average+'%';
+const won=s.hp.every(x=>x===0);
+$('subjectState').textContent=s.ended?(won?'Run complete':'Survived'):average<=30?'Critical':'Active';
+$('specimen').classList.toggle('ended',s.ended);
+$('status').className='status'+(s.ended?' end':average<=30?' warn':'');
+$('status').textContent=s.ended?(won?'Victory — all eight simulated systems have failed.':'Time expired — Heinrich survives. Start a new experiment to try again.'):'Selected system: '+SYSTEMS[s.target][0]+(s.upgrade?' · Amplified research unlocked':'');
+$('bioTitle').textContent=SYSTEMS[s.target][0];$('bio').textContent=SYSTEMS[s.target][1];
+$('systems').replaceChildren();
+SYSTEMS.forEach(([name],i)=>{const b=document.createElement('button');b.className='sys';b.type='button';b.setAttribute('aria-pressed',String(i===s.target));b.setAttribute('aria-label',name+', '+s.hp[i]+' percent integrity');const n=document.createElement('strong');n.textContent=name;const pct=document.createElement('span');pct.className='pct';pct.textContent=s.hp[i]+'%';const m=document.createElement('div');m.className='meter';const f=document.createElement('div');f.className='fill'+(s.hp[i]<35?' low':s.hp[i]<65?' mid':'');f.style.width=s.hp[i]+'%';m.append(f);b.append(n,pct,m);b.onclick=()=>{s.target=i;save();render();};$('systems').append(b);});
+document.querySelectorAll('.tab').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.tab===tab)));
+const c=$('consoleContent');c.replaceChildren();
+if(tab==='genetics'){const v=document.createElement('div');v.className='genetic-visual';v.innerHTML='<div class="gene-icon" aria-hidden="true">≈</div><div class="gene-caption"><strong>Virtual inheritance model</strong>Invented disorders, no real genes or breeding protocols.</div>';c.append(v);}
+if(tab==='chamber'){const v=document.createElement('div');v.className='chamber-visual';v.innerHTML='<div class="house" aria-hidden="true"></div><div><strong>Virtual miniature house</strong><p>Simulation-only scenario. No real exposure calculations.</p></div>';c.append(v);}
+const info=document.createElement('p');info.className='console-info';info.textContent=tab==='general'?'Active target: '+SYSTEMS[s.target][0]+' · Select a system above to change targets.':tab==='genetics'?'Current disorder target: '+SYSTEMS[s.target][0]+'. Only one persistent anomaly may be active.':'Choose a fictional exposure scenario or collect more research points.';c.append(info);
+const actions=document.createElement('div');actions.className='action-list';
+for(const [key,title,cost,desc,price,extraDisabled] of actionData()){const b=document.createElement('button');b.className='action';b.type='button';b.dataset.action=key;b.disabled=s.ended||s.rp<price||Boolean(extraDisabled);const head=document.createElement('div');head.className='action-head';const t=document.createElement('span');t.textContent=title;const tag=document.createElement('span');tag.className='cost';tag.textContent=cost;head.append(t,tag);const d=document.createElement('small');d.textContent=desc;b.append(head,d);b.onclick=()=>act(key);actions.append(b);}c.append(actions);
+$('effect').textContent=s.anomaly?'Genetic disorder active · '+SYSTEMS[s.anomaly.target][0]+' · '+s.anomaly.remaining+' game turns remaining':'';
+$('log').replaceChildren();
+s.logs.forEach(l=>{const d=document.createElement('div');d.className='entry';const time=document.createElement('time');time.textContent='Turn '+String(l.turn).padStart(2,'0');const span=document.createElement('span');span.textContent=l.text;d.append(time,span);$('log').append(d);});
+}
+function act(key){
+const data=actionData().find(x=>x[0]===key);
+if(!data||s.ended||s.rp<data[4]||data[5])return;
+s.rp-=data[4];s.turn++;
+if(key==='observe'){s.rp+=5;log('Observation recorded. +5 RP.');}
+if(key==='hit'){damage(s.target,(s.upgrade?55:38)-s.difficulty*4);log('Fictional system glitch: '+SYSTEMS[s.target][0]+'.');}
+if(key==='cascade'){s.hp.forEach((_,i)=>damage(i,(i===s.target?45:19)-s.difficulty*2));log('Abstract cascade anomaly recorded.');}
+if(key==='upgrade'){s.upgrade=true;log('Founder: Excellent. More imaginary science! Amplified research unlocked.');}
+if(key==='gene'){s.anomaly={target:s.target,remaining:4};damage(s.target,20-s.difficulty*3);log('Virtual inherited disorder activated on '+SYSTEMS[s.target][0]+'. Game-only effect.');}
+if(key==='smoke'){
+const order=s.hp.map((_,i)=>i).filter(i=>s.hp[i]>0);
+for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}
+order.slice(0,3).forEach(i=>damage(i,25-s.difficulty*3));
+log('Cigarette smoke scenario completed. Randomized game strain recorded; no physical exposure or outcome is predicted.');
+}
+if(s.anomaly){damage(s.anomaly.target,8-s.difficulty*2);s.anomaly.remaining--;if(s.anomaly.remaining===0){log('Virtual disorder event concluded.');s.anomaly=null;}}
+s.rp+=2;
+if(s.turn%3===0){s.hp=s.hp.map(v=>v===0?0:clamp(v+3+s.difficulty*3));log('Heinrich activates a fictional recovery bonus.');}
+if(s.hp.every(x=>x===0)){s.ended=true;log('Achievement: Six Legs, Zero Systems.');}
+else if(s.turn>=MAX_TURNS){s.ended=true;log('Heinrich survives. The Founder requests another meeting.');}
+save();render();
+}
+document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;render();});
+$('reset').onclick=()=>{if(s.turn>0&&!s.ended&&!confirm('Start a new experiment? Your current run will be replaced.'))return;s=initial();tab='general';save();render();};
+s=load();$('difficulty').value=String(s.difficulty);render();
+</script>
+</body>
+</html>
